@@ -5,23 +5,23 @@
 _The table of content below the described aspects of the documentation that you should pay attention to._
 
 
-## <Freestyle Heading>
+## Table of content
 
-1. [Style guide](style_guide/style_guide.md)
+1. [Style guide](wiki/Style-guide)
 
-    1.1. [Simple style guide](style_guide/simple_style_guide.md)
+    1.1. [Simple style guide](wiki/Simple-style-guide)
 
     1.2. [University of Oxford](style_guide/files/University_of_Oxford_Style_Guide.pdf)
 
-2. [Table of content](table_of_content/table_of_content.md)
+2. [Table of content](wiki/Table-of-content)
 
-3. [Page templates](templates/templates.md)
+3. [Page templates](wiki/Templates)
 
-    3.1. [Concept](templates/concept.md)
+    3.1. [Concept](wiki/Concept)
 
-    3.2. [Task](templates/task.md)
+    3.2. [Task](wiki/Task)
 
-    3.3. [Reference](templates/reference.md)
+    3.3. [Reference](wiki/Reference)
 
 4. [Diagrams](wiki/Diagrams)
 
@@ -29,8 +29,8 @@ _The table of content below the described aspects of the documentation that you 
 
     4.2. [Sequence diagram](wiki/Sequence-diagram)
 
-    4.3. [Class diagram](wiki/Class-diagram.md)
+    4.3. [Class diagram](wiki/Class-diagram)
 
-    4.4. [State machine diagram](wiki/State-machine-diagram.md)
+    4.4. [State machine diagram](wiki/State-machine-diagram)
 
-5. [ADR](adr/adr.md)
+5. [ADR](wiki/adr.md)
