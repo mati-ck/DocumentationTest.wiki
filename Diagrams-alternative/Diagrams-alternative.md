@@ -36,7 +36,7 @@ This is not a database structure.
 
 _This section presents an example of a class diagram. Diagram prepared in draw io._
 
-![diagram](files/class_diagram.drawio.png)
+[[files/class_diagram.drawio.png]]
 
 [draw.io file](files/class_diagram.drawio)
 
@@ -63,7 +63,7 @@ This is not a database structure.
 
 _This section presents an example of a class diagram. Diagram prepared in draw io._
 
-![diagram](files/class_diagram.drawio.png)
+[[files/class_diagram.drawio.png]]
 
 [draw.io file](files/class_diagram.drawio)
 
