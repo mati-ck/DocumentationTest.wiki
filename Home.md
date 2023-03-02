@@ -27,7 +27,7 @@ _The table of content below the described aspects of the documentation that you 
 
 4. [Diagrams](wiki/Diagrams)
 
-    4.1. [Activity diagram](diagrams/activity_diagram.md)
+    4.1. [Activity diagram](wiki/diagrams/activity_diagram.md)
 
     4.2. [Sequence diagram](diagrams/activity_diagram.md)
 
