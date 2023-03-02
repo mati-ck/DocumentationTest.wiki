@@ -19,7 +19,7 @@ This is not a database structure.
 
 ## Example
 
-::: mermaid
+```mermaid
 sequenceDiagram
     actor User
     User->>B2C: Open invitation link
@@ -61,5 +61,4 @@ sequenceDiagram
     activate B2C
     B2C-->>User: Success
     deactivate B2C
-:::
-
+```
