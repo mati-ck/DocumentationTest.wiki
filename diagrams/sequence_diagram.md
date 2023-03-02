@@ -1,21 +1,14 @@
-# Activity diagram
+# Sequence diagram
 
 ## Summary
 
-_A class diagram is a layer of abstraction that allows you to organize the understanding of dependencies between objects and understand business concepts._
+_A sequence diagram or system sequence diagram (SSD) shows process interactions arranged in time sequence in the field of software engineering. It depicts the processes involved and the equence of messages exchanged between the processes needed to carry out the functionality._
 
 ## Detailed Overview
 
-### Benefits of designing a class diagram
+Sequence diagrams are typically associated with use case realizations in the 4+1 architectural view model of the system under development. Sequence diagrams are sometimes called event diagrams or event scenarios.
 
-* It will help to establish the correct understanding of design concepts
-* It will help develop abstractions and design generalities
-* It will help to design a good-quality database structure
-* It will help to establish a common language and terminology with business.
-* It will help to visualize dependencies between classes.
-
-Think of classes as data forms and their behaviors.
-This is not a database structure.
+For a particular scenario of a use case, the diagrams show the events that external actors generate, their order, and possible inter-system events.[1] All systems are treated as a black box; the diagram places emphasis on events that cross the system boundary from actors to systems. A system sequence diagram should be done for the main success scenario of the use case, and frequent or complex alternative scenarios.
 
 ## Example
 
@@ -61,4 +54,5 @@ sequenceDiagram
     activate B2C
     B2C-->>User: Success
     deactivate B2C
+    
 ```
