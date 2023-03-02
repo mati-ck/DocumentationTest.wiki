@@ -35,11 +35,11 @@ _The table of content below the described aspects of the documentation that you 
 
 5. [Diagrams alternative](wiki/Diagrams-alternative)
 
-    5.1. [Activity diagram](wiki/Diagrams-alternative)
+    5.1. [Activity diagram](wiki/Diagrams-alternative#activity-diagram)
 
-    5.2. [Sequence diagram](wiki/Diagrams-alternative)
+    5.2. [Sequence diagram](wiki/Diagrams-alternative#sequence-diagram)
 
-    5.3. [Class diagram](wiki/Diagrams-alternative)
+    5.3. [Class diagram](wiki/Diagrams-alternative#class-diagram)
 
     5.4. [State machine diagram](wiki/Diagrams-alternative#machine-state-diagram)
 
