@@ -33,14 +33,14 @@ _The table of content below the described aspects of the documentation that you 
 
     4.4. [State machine diagram](wiki/State-machine-diagram)
 
-5. [Diagrams alternative](wiki/Diagrams-alternative-version)
+5. [Diagrams alternative](wiki/Diagrams-alternative)
 
-    5.1. [Activity diagram](wiki/Diagrams-alternative-version)
+    5.1. [Activity diagram](wiki/Diagrams-alternative)
 
-    5.2. [Sequence diagram](wiki/Diagrams-alternative-version)
+    5.2. [Sequence diagram](wiki/Diagrams-alternative)
 
-    5.3. [Class diagram](wiki/Diagrams-alternative-version)
+    5.3. [Class diagram](wiki/Diagrams-alternative)
 
-    5.4. [State machine diagram](wiki/Diagrams-alternative-version)
+    5.4. [State machine diagram](wiki/Diagrams-alternative#machine-state-diagram)
 
 6. [ADR](wiki/adr.md)
