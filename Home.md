@@ -7,8 +7,6 @@ _The table of content below the described aspects of the documentation that you 
 
 ## <Freestyle Heading>
 
-[Page Name](wiki/Page-Name)
-
 1. [Style guide](style_guide/style_guide.md)
 
     1.1. [Simple style guide](style_guide/simple_style_guide.md)
@@ -27,12 +25,12 @@ _The table of content below the described aspects of the documentation that you 
 
 4. [Diagrams](wiki/Diagrams)
 
-    4.1. [Activity diagram](wiki/diagrams/activity_diagram.md)
+    4.1. [Activity diagram](wiki/Activity-diagram)
 
-    4.2. [Sequence diagram](diagrams/activity_diagram.md)
+    4.2. [Sequence diagram](wiki/Sequence-diagram)
 
-    4.3. [Class diagram](diagrams/class_diagram.md)
+    4.3. [Class diagram](wiki/Class-diagram.md)
 
-    4.4. [State machine diagram](diagrams/state_machine_diagram.md)
+    4.4. [State machine diagram](wiki/State-machine-diagram.md)
 
 5. [ADR](adr/adr.md)
